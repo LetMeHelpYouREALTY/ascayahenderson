@@ -3,8 +3,6 @@ import { SITE_URL } from "@/lib/contact";
 
 export default function sitemap(): MetadataRoute.Sitemap {
   const baseUrl = SITE_URL;
-  const lastModified = new Date();
-
   // Core pages
   const corePages = [
     { url: baseUrl, priority: 1.0, changeFrequency: "weekly" as const },
@@ -305,7 +303,6 @@ export default function sitemap(): MetadataRoute.Sitemap {
 
   return allPages.map((page) => ({
     url: page.url,
-    lastModified,
     changeFrequency: page.changeFrequency,
     priority: page.priority,
   }));
