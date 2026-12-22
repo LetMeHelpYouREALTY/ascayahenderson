@@ -42,8 +42,8 @@ export default function NamedCampuses({ path }: NamedCampusesProps) {
           >
             CCSD Zoning Search
           </a>
-          . Call or text {ctaPhone.display} and we will map drive time from{" "}
-          {nap.fullAddress}.
+          . Call or text {ctaPhone.display} and we will map drive time to each
+          campus.
         </p>
       </div>
     </div>

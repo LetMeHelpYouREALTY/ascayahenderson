@@ -56,7 +56,7 @@ export default function WhyChooseUs() {
             id="why-choose-heading"
             className="text-3xl md:text-4xl lg:text-5xl font-bold text-slate-900 mb-4 scroll-mt-32"
           >
-            Start at 9406 W Lake Mead Blvd — then we drive Summerlin or
+            Start at our office — then we drive Summerlin or
             Henderson
           </h2>
           <HeadingPhoto
@@ -65,12 +65,12 @@ export default function WhyChooseUs() {
             photo={photos.agent}
             priority
             heading={
-              "Start at 9406 W Lake Mead Blvd \u2014 then we drive Summerlin or Henderson"
+              "Start at our office \u2014 then we drive Summerlin or Henderson"
             }
           />
           <p className="text-xl text-slate-600 max-w-3xl mx-auto">
             Appointments start at Berkshire Hathaway HomeServices Nevada
-            Properties, Suite 100. We sequence the tour from this desk — not a
+            Properties, License S.0197614.LLC. We sequence the tour from this desk — not a
             call center.
           </p>
         </div>

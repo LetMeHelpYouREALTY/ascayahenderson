@@ -21,7 +21,7 @@ export const metadata: Metadata = pageMetadata({
   title:
     "Berkshire Hathaway HomeServices The Ridges | Las Vegas Luxury Real Estate",
   description:
-    "Find The Ridges homes with Berkshire Hathaway HomeServices Nevada Properties. Guard-gated Summerlin ridge lots, 15–20 minutes from Suite 100. Median $2.5M, 42 listings, 67 DOM (January 2026). Call (702) 500-1955.",
+    "Find The Ridges homes with Berkshire Hathaway HomeServices Nevada Properties. Guard-gated Summerlin ridge lots, 15–20 minutes from our office. Median $2.5M, 42 listings, 67 DOM (January 2026). Call (702) 500-1955.",
   keywords: [
     "Berkshire Hathaway HomeServices The Ridges",
     "The Ridges homes for sale",
@@ -47,7 +47,7 @@ export default function TheRidgesPage() {
             />
 
             <p className="text-xl text-slate-600">
-              Guard-gated ridge lots, 15–20 minutes from Suite 100. $2.5M
+              Guard-gated ridge lots, 15–20 minutes from our office. $2.5M
               median, 67 DOM, 42 listings (January 2026) with{" "}
               <strong>Berkshire Hathaway HomeServices</strong> and Dr. Jan
               Duffy.
@@ -112,14 +112,13 @@ export default function TheRidgesPage() {
                 desert views. When buyers compare ridge-top lots to Downtown
                 Summerlin retail, they start with{" "}
                 <strong>Berkshire Hathaway HomeServices</strong> so gate lists
-                and showing windows are confirmed from Suite 100.
+                and showing windows are confirmed from our office.
               </p>
               <p>
                 Six villages—Bear&apos;s Best, Falcon Ridge, Azure, Talon Ridge,
                 Silver Ridge, and Eagle Hills—share architectural guidelines.
                 Square footage, lot elevation, and golf-club access vary by
-                village. Compare those numbers at 9406 W Lake Mead Blvd, Suite
-                100 instead of a slogan. Photography and access are scheduled,
+                village. Compare those numbers at our office instead of a slogan. Photography and access are scheduled,
                 not improvised.
               </p>
               <p>
@@ -130,8 +129,7 @@ export default function TheRidgesPage() {
                 community's inception. Dr. Jan Duffy understands that luxury
                 transactions require gate lists, photography scoped in writing,
                 and addresses kept off group texts. The BHHS referral desk
-                connects Ridges appointments from 9406 W Lake Mead Blvd, Suite
-                100 — typically 15–20 minutes to the guardhouse.
+                connects Ridges appointments from our office — typically 15–20 minutes to the guardhouse.
               </p>
 
               <CommunityHighlights path="/neighborhoods/the-ridges" />
@@ -158,11 +156,11 @@ export default function TheRidgesPage() {
               <p>
                 Working with <strong>Berkshire Hathaway HomeServices</strong> in
                 The Ridges means working with agents who schedule gate lists,
-                photography, and off-market windows from Suite 100. Dr. Jan
+                photography, and off-market windows from our office. Dr. Jan
                 Duffy coordinates access with architects, designers, and
                 property managers when the brief includes those vendors. When
                 the list price is measured in millions, the Berkshire Hathaway
-                name is on the paperwork at 9406 W Lake Mead Blvd.
+                name is on the paperwork at our office
               </p>
             </div>
           </section>
@@ -173,11 +171,11 @@ export default function TheRidgesPage() {
           {/* CTA */}
           <section className="text-center bg-blue-600 text-white rounded-2xl p-8 md:p-12 max-w-4xl mx-auto">
             <h2 className="text-3xl md:text-4xl font-bold mb-4">
-              Put your name on a Ridges gate list from Suite 100
+              Put your name on a Ridges gate list from our office
             </h2>
             <p className="text-xl text-blue-100 mb-8">
               Book a confidential Ridges gate tour. Estate showings are
-              sequenced from the 9406 W Lake Mead Blvd office so you are not
+              sequenced from our office so you are not
               sitting in valley traffic between villages.
             </p>
             <CtaActions variant="onDark" />

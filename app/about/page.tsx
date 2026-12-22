@@ -1,18 +1,6 @@
 import Link from "next/link";
 import Image from "next/image";
-import {
-  Phone,
-  Mail,
-  Award,
-  Users,
-  Home,
-  TrendingUp,
-  MapPin,
-  Shield,
-  Star,
-  Clock,
-  ArrowRight,
-} from "lucide-react";
+import { Phone, Mail, Award, Users, Home, MapPin, Shield, Star, Clock, ArrowRight } from "lucide-react";
 import type { Metadata } from "next";
 import { pageMetadata, absoluteUrl } from "@/lib/seo";
 import CtaActions from "@/components/sections/CtaActions";
@@ -22,7 +10,7 @@ import ExpertQuote from "@/components/sections/ExpertQuote";
 import HeadingPhoto from "@/components/sections/HeadingPhoto";
 import LeftoverBand from "@/components/sections/LeftoverBand";
 
-import { maps, googleReviewsUrl } from "@/lib/contact";
+import { googleReviewsUrl, calendly } from "@/lib/contact";
 import { mediaUrl, photos } from "@/lib/media";
 import OfficeRealScout from "@/components/realscout/OfficeRealScout";
 
@@ -58,10 +46,8 @@ const personSchema = {
     name: "Berkshire Hathaway HomeServices Nevada Properties",
     address: {
       "@type": "PostalAddress",
-      streetAddress: "9406 W Lake Mead Blvd, Suite 100",
       addressLocality: "Las Vegas",
       addressRegion: "NV",
-      postalCode: "89134",
     },
   },
   hasCredential: {
@@ -170,7 +156,7 @@ export default function AboutPage() {
                     the resources to deliver exceptional results.
                   </p>
                   <p>
-                    Files start at Suite 100. Square-footage tours, listing
+                    Files start at our office. Square-footage tours, listing
                     APNs, 55+ occupancy packets, and California inbound nets get
                     the same dated CMA. Real estate is a walkthrough and a
                     number, not a caption.
@@ -199,34 +185,25 @@ export default function AboutPage() {
                     </a>
                     <div className="flex items-start text-slate-700">
                       <MapPin className="h-5 w-5 mr-3 text-blue-600 mt-0.5" />
-                      <address className="not-italic">
-                        9406 W Lake Mead Blvd, Suite 100
+                      <p>
+                        Berkshire Hathaway HomeServices Nevada Properties
                         <br />
-                        Las Vegas, NV 89134
-                      </address>
+                        License S.0197614.LLC
+                      </p>
                     </div>
                     <div className="flex items-center text-slate-700">
                       <Clock className="h-5 w-5 mr-3 text-blue-600" />
                       Mon-Fri 9am-6pm, Sat 10am-4pm, Sun by appointment
                     </div>
                   </div>
-                  <div className="rounded-lg overflow-hidden mt-6 border border-slate-200">
-                    <iframe
-                      title="Map to Berkshire Hathaway HomeServices Nevada Properties, 9406 W Lake Mead Blvd"
-                      src={maps.embedSrc}
-                      className="w-full h-56"
-                      loading="lazy"
-                      referrerPolicy="no-referrer-when-downgrade"
-                    />
-                  </div>
                   <div className="flex flex-col sm:flex-row gap-3 mt-4">
                     <a
-                      href={maps.directionsUrl}
+                      href={calendly.showingUrl}
                       target="_blank"
-                      rel="noopener noreferrer"
+                      rel="noopener"
                       className="inline-flex items-center justify-center min-h-[44px] px-4 py-2 rounded-md bg-blue-600 text-white font-semibold hover:bg-blue-700"
                     >
-                      Get Directions
+                      Book a call
                     </a>
                     <a
                       href={googleReviewsUrl}
@@ -330,11 +307,11 @@ export default function AboutPage() {
           {/* Why BHHS Section */}
           <section className="mb-16 bg-slate-900 text-white rounded-2xl p-8 md:p-12 max-w-6xl mx-auto">
             <h2 className="scroll-mt-32 text-3xl md:text-4xl font-bold mb-4 text-center">
-              License S.0197614.LLC on the card at 9406 W Lake Mead Blvd
+              License S.0197614.LLC on the card at our office
             </h2>
             <p className="text-slate-300 text-center max-w-3xl mx-auto mb-8">
               Berkshire Hathaway HomeServices Nevada Properties holds the desk.
-              Appointments start at Suite 100. Call or text (702) 500-1955. The
+              Appointments start at our office. Call or text (702) 500-1955. The
  Call (702) 500-1955.
             </p>
             <div className="grid md:grid-cols-3 gap-8 mb-8">
@@ -347,8 +324,8 @@ export default function AboutPage() {
                 </h3>
                 <p className="text-slate-300 text-sm">
                   The brokerage on the contract is Berkshire Hathaway
-                  HomeServices Nevada Properties, not a slogan. Suite 100 is the
-                  Maps pin.
+                  HomeServices Nevada Properties, not a slogan. License
+                  S.0197614.LLC.
                 </p>
               </div>
               <div className="text-center">
@@ -360,7 +337,7 @@ export default function AboutPage() {
                 </h3>
                 <p className="text-slate-300 text-sm">
                   50,000+ BHHS agents for a California listing referral paired
-                  with a Suite 100 buyer file.
+                  with a buyer file.
                 </p>
               </div>
               <div className="text-center">
@@ -389,11 +366,10 @@ export default function AboutPage() {
           {/* Areas Served */}
           <section className="mb-16 max-w-6xl mx-auto">
             <h2 className="text-3xl md:text-4xl font-bold text-slate-900 mb-4 text-center">
-              The Ridges, Summerlin, Henderson, NLV — commute minutes from Suite
-              100
+              The Ridges, Summerlin, Henderson, NLV — commute minutes from our office
             </h2>
             <p className="text-slate-600 text-center max-w-3xl mx-auto mb-8">
-              Files start at 9406 W Lake Mead Blvd, Suite 100. Summerlin is
+              Files start at our office. Summerlin is
               10–15 minutes. The Ridges gate is 15–20. Henderson is 25–35 via
               I-215 east. North Las Vegas new construction is a separate
               afternoon. Call (702) 500-1955.
@@ -423,7 +399,7 @@ export default function AboutPage() {
           {/* Client Testimonials */}
           <section className="mb-16 max-w-5xl mx-auto">
             <h2 className="text-3xl md:text-4xl font-bold text-slate-900 mb-4 text-center">
-              Dated files and Google Reviews — 4.9 on the Suite 100 pin
+              Dated files and Google Reviews — 4.9 on our office
             </h2>
             <p className="text-slate-600 text-center max-w-3xl mx-auto mb-8">
               With a 5.0★ rating from 50 Realtor.com reviews and hundreds of satisfied clients, Dr. Jan
@@ -472,7 +448,7 @@ export default function AboutPage() {
           {/* CTA */}
           <section className="text-center bg-blue-600 text-white rounded-2xl p-8 md:p-12 max-w-4xl mx-auto">
             <h2 className="text-3xl md:text-4xl font-bold mb-4">
-              Book Suite 100 — license S.0197614.LLC is on the card
+              Book a call — license S.0197614.LLC is on the card
             </h2>
             <p className="text-xl text-blue-100 mb-8">
               Questions about buying or selling in Las Vegas? Call or text Dr.

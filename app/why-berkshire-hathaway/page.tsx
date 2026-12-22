@@ -14,7 +14,7 @@ export const metadata: Metadata = pageMetadata({
   path: "/why-berkshire-hathaway",
   title: "Why Choose Berkshire Hathaway HomeServices | Las Vegas Real Estate",
   description:
-    "See what Berkshire Hathaway HomeServices Nevada Properties puts on a listing file. Marketing samples at Suite 100. Call (702) 500-1955.",
+    "See what Berkshire Hathaway HomeServices Nevada Properties puts on a listing file. Marketing samples at our office. Call (702) 500-1955.",
   keywords: [
     "Berkshire Hathaway HomeServices",
     "why choose BHHS",
@@ -85,7 +85,7 @@ export default function WhyBerkshireHathawayPage() {
           {/* Stats Section */}
           <section className="mb-16 bg-blue-600 text-white rounded-2xl p-8 md:p-12 max-w-5xl mx-auto">
             <h2 className="text-3xl font-bold mb-8 text-center">
-              50,000 agents, $138B 2024 volume — then ask what Suite 100 puts on
+              50,000 agents, $138B 2024 volume — then ask what our office puts on
               YOUR file
             </h2>
             <div className="grid grid-cols-2 md:grid-cols-4 gap-8">
@@ -125,8 +125,7 @@ export default function WhyBerkshireHathawayPage() {
               sign
             </h2>
             <p className="text-xl text-slate-300 mb-8">
-              Call (702) 500-1955. License S.0197614.LLC. Suite 100 on W Lake
-              Mead Blvd.
+              Call (702) 500-1955. License S.0197614.LLC. Our office
             </p>
             <CtaActions variant="onDark" />
           </section>

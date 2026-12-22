@@ -50,7 +50,7 @@ export default async function PropertyPage(props: PropertyPageProps) {
             <p className="text-slate-700 mb-6">
               Live MLS details for listing reference{" "}
               <span className="font-semibold">{params.id}</span> are shown
-              through RealScout. Tours start from {nap.fullAddress} unless we
+              through RealScout. Tours are set by appointment, or we
               meet at the property. Dr. Jan Duffy can pull the listing packet,
               comps, and a private showing time.
             </p>

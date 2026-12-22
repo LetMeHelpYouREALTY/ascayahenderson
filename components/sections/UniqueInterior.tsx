@@ -16,10 +16,10 @@ export default function UniqueInterior({
   if (!copy) return null;
 
   const h2 = listingId
-    ? `Showing plan for MLS ${listingId} from ${nap.street}`
+    ? `Showing plan for MLS ${listingId}`
     : copy.h2;
   const body = listingId
-    ? `Live MLS reference ${listingId} is routed from ${nap.fullAddress} unless we meet at the property. ${copy.body}`
+    ? `Live MLS reference ${listingId} is scheduled by appointment, or we meet at the property. ${copy.body}`
     : copy.body;
 
   return (

@@ -8,7 +8,7 @@ import {
 
 /**
  * Picks a still from the section heading. Alt text is the heading itself.
- * Place names win over generic words such as "question" or "Suite 100".
+ * Place names win over generic words such as "question" or "Our office".
  */
 
 function generated(file: string): SitePhoto {

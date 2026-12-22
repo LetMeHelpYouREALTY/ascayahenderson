@@ -95,7 +95,7 @@ export const ASCAYA_GUIDES: readonly AscayaGuide[] = [
       {
         heading: "Who represents you at Ascaya?",
         answer:
-          "Dr. Jan Duffy, REALTOR®, license S.0197614.LLC, with Berkshire Hathaway HomeServices Nevada Properties. Tours start with a call or text to (702) 500-1955. The office is 9406 W Lake Mead Blvd, Suite 100, Las Vegas, NV 89134.",
+          "Dr. Jan Duffy, REALTOR®, license S.0197614.LLC, with Berkshire Hathaway HomeServices Nevada Properties. Tours start with a call or text to (702) 500-1955. The brokerage is Berkshire Hathaway HomeServices Nevada Properties, License S.0197614.LLC.",
       },
     ],
     faqs: [
@@ -395,7 +395,7 @@ export const ASCAYA_GUIDES: readonly AscayaGuide[] = [
       {
         heading: "Where do you meet Dr. Jan Duffy?",
         answer:
-          "The brokerage office is 9406 W Lake Mead Blvd, Suite 100, Las Vegas, NV 89134. Ascaya tours meet at One Ascaya Blvd, Henderson, NV 89012, after the gate is set. Hours are Monday through Friday 9:00 AM to 6:00 PM, Saturday 10:00 AM to 4:00 PM, and Sunday by appointment.",
+          "The brokerage is Berkshire Hathaway HomeServices Nevada Properties, License S.0197614.LLC. Ascaya tours meet at One Ascaya Blvd, Henderson, NV 89012, after the gate is set. Hours are Monday through Friday 9:00 AM to 6:00 PM, Saturday 10:00 AM to 4:00 PM, and Sunday by appointment.",
       },
     ],
     faqs: [
@@ -441,7 +441,7 @@ export const ASCAYA_GUIDES: readonly AscayaGuide[] = [
       {
         heading: "What does the listing appointment include?",
         answer:
-          "A walkthrough at the property, a pricing recommendation, and a plan for photos, showings, and the guard gate. The office for paperwork is 9406 W Lake Mead Blvd, Suite 100, Las Vegas, NV 89134.",
+          "A walkthrough at the property, a pricing recommendation, and a plan for photos, showings, and the guard gate. The office for paperwork is our office.",
         points: [
           {
             heading: "Property walkthrough",
@@ -477,7 +477,7 @@ export const ASCAYA_GUIDES: readonly AscayaGuide[] = [
       {
         question: "Where do we sign the listing?",
         answer:
-          "At the property or at 9406 W Lake Mead Blvd, Suite 100, Las Vegas, NV 89134. Sunday is by appointment.",
+          "At the property or at our office. Sunday is by appointment.",
       },
     ],
   },
@@ -510,7 +510,7 @@ export const ASCAYA_GUIDES: readonly AscayaGuide[] = [
       {
         heading: "How do you request the valuation?",
         answer:
-          "Call or text (702) 500-1955, or send the address through the contact form. Office hours are Monday through Friday 9:00 AM to 6:00 PM and Saturday 10:00 AM to 4:00 PM. Sunday is by appointment. The office is 9406 W Lake Mead Blvd, Suite 100, Las Vegas, NV 89134.",
+          "Call or text (702) 500-1955, or send the address through the contact form. Office hours are Monday through Friday 9:00 AM to 6:00 PM and Saturday 10:00 AM to 4:00 PM. Sunday is by appointment. The brokerage is Berkshire Hathaway HomeServices Nevada Properties, License S.0197614.LLC.",
       },
     ],
     faqs: [

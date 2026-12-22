@@ -54,7 +54,7 @@ const neighborhoods = [
     name: "Summerlin",
     price: "$625K",
     description:
-      "10–15 minutes from Suite 100. Red Rock trailheads and Downtown Summerlin on the same west clock.",
+      "10–15 minutes from our office. Red Rock trailheads and Downtown Summerlin on the same west clock.",
   },
   {
     name: "Henderson",
@@ -72,7 +72,7 @@ const neighborhoods = [
     name: "The Ridges",
     price: "$2.5M",
     description:
-      "15–20 minutes to the guardhouse. Gate lists confirmed from Suite 100.",
+      "15–20 minutes to the guardhouse. Gate lists confirmed from our office.",
   },
   {
     name: "North Las Vegas",
@@ -110,7 +110,7 @@ export default function BuyersPage() {
             <p className="text-xl text-slate-600 mb-8">
               When you work with a{" "}
               <strong>Berkshire Hathaway HomeServices</strong> buyer's agent,
-              the seller-paid buyer-broker fee is explained at Suite 100 — and
+              the seller-paid buyer-broker fee is explained at our office — and
               it costs you nothing at the closing table. The representation is
               yours.
             </p>
@@ -144,7 +144,7 @@ export default function BuyersPage() {
                   The seller pays the buyer-broker fee — the file is still yours
                 </h2>
                 <p className="text-slate-300 mb-6">
-                  Buyer representation is explained at Suite 100. The seller
+                  Buyer representation is explained at our office. The seller
                   typically pays the buyer-broker fee, and the agency file is
                   yours. <strong>Berkshire Hathaway HomeServices</strong> agents
                   write offers, inspections, and occupancy dates for the buyer —
@@ -188,12 +188,11 @@ export default function BuyersPage() {
           {/* Neighborhood Guide */}
           <section className="mb-16 bg-slate-50 rounded-2xl p-8 md:p-12 max-w-6xl mx-auto">
             <h2 className="text-3xl font-bold text-slate-900 mb-4 text-center">
-              January 2026 medians by village — then we time the drive from
-              Suite 100
+              January 2026 medians by village — then we time the drive from our office
             </h2>
             <p className="text-slate-600 text-center max-w-3xl mx-auto mb-8">
               Published January 2026 bands, not a live quote. Square footage,
-              HOA dues, and commute minutes from 9406 W Lake Mead Blvd beat a
+              HOA dues, and commute minutes from our office beat a
               slogan. Named campuses are mapped by address at ccsd.net/zoning.
             </p>
             <div className="grid md:grid-cols-2 lg:grid-cols-3 gap-4">
@@ -233,7 +232,7 @@ export default function BuyersPage() {
               California, first-time, or $1M+ — three different first desks
             </h2>
             <p className="text-slate-600 text-center max-w-3xl mx-auto mb-8">
-              First-time paperwork is FHA/VA at Suite 100. California relocators
+              First-time paperwork is FHA/VA at our office. California relocators
               compare net proceeds to ZIP targets, then a three-day itinerary.
               Luxury buyers confirm gate lists here. Call (702) 500-1955.
             </p>
@@ -295,10 +294,10 @@ export default function BuyersPage() {
           {/* Why BHHS */}
           <section className="mb-16 max-w-5xl mx-auto">
             <h2 className="scroll-mt-32 text-3xl font-bold text-slate-900 mb-4 text-center">
-              Buyer-agency paperwork at Suite 100 before any model row
+              Buyer-agency paperwork at our office before any model row
             </h2>
             <p className="text-slate-600 text-center max-w-3xl mx-auto mb-8">
-              Representation is signed at 9406 W Lake Mead Blvd, Suite 100.
+              Representation is signed at our office.
               License S.0197614.LLC is on the card. Call (702) 500-1955 before
               the first builder visit.
             </p>
@@ -336,7 +335,7 @@ export default function BuyersPage() {
                 </h3>
                 <p className="text-slate-600 text-sm">
                   Dr. Jan has served Las Vegas since 2008 with $127M+ in
-                  transactions from Suite 100
+                  transactions from our office
                 </p>
               </div>
               <div className="text-center">
@@ -344,7 +343,7 @@ export default function BuyersPage() {
                   <TrendingUp className="h-7 w-7 text-blue-600" />
                 </div>
                 <h3 className="font-bold text-slate-900 mb-2">
-                  Offer math at 9406 W Lake Mead Blvd
+                  Offer math at our office
                 </h3>
                 <p className="text-slate-600 text-sm">
                   500+ closed files. Escalation and inspection terms are written
@@ -362,7 +361,7 @@ export default function BuyersPage() {
           {/* CTA */}
           <section className="text-center bg-slate-900 text-white rounded-2xl p-8 md:p-12 max-w-4xl mx-auto">
             <h2 className="text-3xl md:text-4xl font-bold mb-4">
-              Register as buyer agent at 9406 W Lake Mead Blvd before any model
+              Register as buyer agent at our office before any model
             </h2>
             <p className="text-xl text-slate-300 mb-8">
               Questions about buying in Las Vegas? Call or text Dr. Jan Duffy

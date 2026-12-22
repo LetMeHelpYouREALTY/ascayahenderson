@@ -27,7 +27,7 @@ export const metadata: Metadata = pageMetadata({
   title:
     "Berkshire Hathaway HomeServices Summerlin | Las Vegas Luxury Real Estate",
   description:
-    "Find Summerlin homes with Berkshire Hathaway HomeServices Nevada Properties. Downtown Summerlin and Red Rock trailheads are 10–15 minutes from Suite 100. January 2026 median $625K. Call (702) 500-1955.",
+    "Find Summerlin homes with Berkshire Hathaway HomeServices Nevada Properties. Downtown Summerlin and Red Rock trailheads are 10–15 minutes from our office. January 2026 median $625K. Call (702) 500-1955.",
   keywords: [
     "Berkshire Hathaway HomeServices Summerlin",
     "Summerlin homes for sale",
@@ -77,7 +77,7 @@ export default function SummerlinPage() {
 
             <p className="text-xl text-slate-600">
               Downtown Summerlin and Red Rock trailheads share a 10–15 minute
-              clock from Suite 100 with Dr. Jan Duffy at{" "}
+              clock from our office with Dr. Jan Duffy at{" "}
               <strong>Berkshire Hathaway HomeServices</strong> Nevada
               Properties.
             </p>
@@ -100,8 +100,7 @@ export default function SummerlinPage() {
             data-market-snapshot="/neighborhoods/summerlin"
           >
             <h2 className="scroll-mt-32 text-2xl font-bold mb-8 text-center">
-              342 listings, 22 days — January 2026 Summerlin snapshot from Suite
-              100
+              342 listings, 22 days — January 2026 Summerlin snapshot from our office
             </h2>
             <div className="grid grid-cols-2 md:grid-cols-4 gap-6">
               <div className="text-center">
@@ -141,7 +140,7 @@ export default function SummerlinPage() {
                 west-valley plat. As a{" "}
                 <strong>Berkshire Hathaway HomeServices</strong>
                 agent specializing in Summerlin real estate, Dr. Jan Duffy times
-                village tours from Suite 100 so you compare The Trails, Downtown
+                village tours from our office so you compare The Trails, Downtown
                 Summerlin, and Red Rock trailheads on the same clock.
               </p>
               <p>
@@ -150,7 +149,7 @@ export default function SummerlinPage() {
                 Valley. Red Rock Canyon trailheads sit on the same west clock as
                 the villages — hiking and bike paths minutes from listing
                 streets. With over 150 parks, 150 miles of trails, and nine golf
-                courses, we compare acreage and drive time from Suite 100, not a
+                courses, we compare acreage and drive time from our office, not a
                 slogan.
               </p>
               <p>
@@ -161,7 +160,7 @@ export default function SummerlinPage() {
                 nuances of each village—from the parks and recreation amenities
                 of The Paseos parks to The Ridges estate streets. Affinity condo
                 square footage and Red Rock Country Club custom lots are
-                separate files. BHHS maps both from Suite 100.
+                separate files. BHHS maps both from our office.
               </p>
 
               <CommunityHighlights path="/neighborhoods/summerlin" />
@@ -179,13 +178,13 @@ export default function SummerlinPage() {
                 <strong>$625,000</strong> represents solid appreciation while
                 still offering value compared to similar communities in
                 California. Buyers relocating from the West Coast compare
-                January 2026 medians at Suite 100 against California net
+                January 2026 medians at our office against California net
                 proceeds — with no Nevada state income tax.
               </p>
               <p>
                 Working with a <strong>Berkshire Hathaway HomeServices</strong>{" "}
                 agent gives you access to listings before they hit the market
-                and offer math written at 9406 W Lake Mead Blvd. Dr. Jan Duffy
+                and offer math written at our office. Dr. Jan Duffy
                 has been serving Summerlin since 2008 — which streets have
                 mountain views and which builder rows we register first are desk
                 facts, not a search screenshot.
@@ -200,12 +199,11 @@ export default function SummerlinPage() {
           {/* CTA */}
           <section className="text-center bg-blue-600 text-white rounded-2xl p-8 md:p-12 max-w-4xl mx-auto">
             <h2 className="text-3xl md:text-4xl font-bold mb-4">
-              Book a Red Rock and Trails loop from Lake Mead Blvd
+              Book a Red Rock and Trails loop from our office
             </h2>
             <p className="text-xl text-blue-100 mb-8">
               Tour Red Rock trailheads and Summerlin villages with Dr. Jan
-              Duffy. Same-day showings start 10–15 minutes from the Lake Mead
-              Blvd office.
+              Duffy. Same-day showings start 10–15 minutes from our office.
             </p>
             <CtaActions variant="onDark" />
           </section>

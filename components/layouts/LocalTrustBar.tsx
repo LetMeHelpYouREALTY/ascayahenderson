@@ -1,11 +1,5 @@
-import { Phone, Navigation, Star, Clock } from "lucide-react";
-import {
-  ctaPhone,
-  nap,
-  hoursSummary,
-  maps,
-  googleReviewsUrl,
-} from "@/lib/contact";
+import { Phone, Star, Clock, Calendar } from "lucide-react";
+import { ctaPhone, nap, hoursSummary, googleReviewsUrl, calendly } from "@/lib/contact";
 
 export default function LocalTrustBar() {
   return (
@@ -29,13 +23,13 @@ export default function LocalTrustBar() {
             Call {ctaPhone.display}
           </a>
           <a
-            href={maps.directionsUrl}
+            href={calendly.showingUrl}
             target="_blank"
-            rel="noopener noreferrer"
+            rel="noopener"
             className="inline-flex items-center hover:text-blue-200"
           >
-            <Navigation className="h-3.5 w-3.5 mr-1" aria-hidden="true" />
-            Directions
+            <Calendar className="h-3.5 w-3.5 mr-1" aria-hidden="true" />
+            Book a call
           </a>
           <a
             href={googleReviewsUrl}

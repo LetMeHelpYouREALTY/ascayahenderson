@@ -183,7 +183,7 @@ export default async function Home() {
                 }
               />
               <p className="text-lg text-slate-600 mb-8 text-center">
-                Same west-valley start at 9406 W Lake Mead Blvd, Suite 100. We
+                Same west-valley start at our office. We
                 pick two contrasting pins so you are not averaging the whole
                 valley.
               </p>
@@ -299,7 +299,7 @@ export default async function Home() {
       <SupportFaqs path="/" />
       <LeftoverBand path="/" slot={1} />
       <p className="sr-only">
-        {nap.name}. {nap.fullAddress}. Call {ctaPhone.display}.
+        {nap.name}. License {nap.license}. Call {ctaPhone.display}.
       </p>
     </main>
   );

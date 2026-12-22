@@ -36,7 +36,7 @@ describe("Ascaya guide pages", () => {
     expect(html).toContain("Where is Ascaya in Henderson?");
     expect(html).toContain("FAQPage");
     expect(html).toContain("(702) 500-1955");
-    expect(html).toContain("9406 W Lake Mead Blvd, Suite 100");
+    expect(html).toContain("License S.0197614.LLC");
     expect(html).toContain("1 Ascaya Blvd");
     expect(html).toContain("realscout-office-listings");
     expect(html).toContain("Greater Las Vegas Association");

@@ -2,13 +2,7 @@ import Link from "next/link";
 import CtaActions from "@/components/sections/CtaActions";
 import HeadingPhoto from "@/components/sections/HeadingPhoto";
 import OfficeRealScout from "@/components/realscout/OfficeRealScout";
-import {
-  ctaPhone,
-  googleReviewsUrl,
-  hoursSummary,
-  maps,
-  nap,
-} from "@/lib/contact";
+import { ctaPhone, googleReviewsUrl, hoursSummary, nap, calendly } from "@/lib/contact";
 import { photos } from "@/lib/media";
 import { generateBreadcrumbSchema, generateFAQSchema } from "@/lib/schema";
 import { ascayaRelatedLinks, type AscayaGuide } from "@/lib/ascaya-guides";
@@ -129,10 +123,12 @@ export default function AscayaGuidePage({ guide }: AscayaGuidePageProps) {
               Directions to Ascaya
             </a>
             <a
-              href={maps.directionsUrl}
+              href={calendly.showingUrl}
+              target="_blank"
+              rel="noopener"
               className="inline-flex min-h-[44px] items-center justify-center rounded-md border border-slate-300 px-4 py-2 text-sm font-semibold text-slate-900 hover:bg-slate-50"
             >
-              Directions to the office
+              Book a call
             </a>
             <a
               href={googleReviewsUrl}
@@ -196,7 +192,7 @@ export default function AscayaGuidePage({ guide }: AscayaGuidePageProps) {
             </h2>
             <p className="mb-4 text-lg text-slate-700">
               Ascaya tours meet at {ASCAYA_ADDRESS}. Paperwork and weekday
-              meetings are at {nap.fullAddress}. Call {ctaPhone.display}.{" "}
+              meetings are by appointment. Call {ctaPhone.display}.{" "}
               {hoursSummary}.
             </p>
             <iframe
@@ -207,8 +203,7 @@ export default function AscayaGuidePage({ guide }: AscayaGuidePageProps) {
               className="h-72 w-full rounded-xl border-0"
             />
             <p className="mt-4 text-sm text-slate-600">
-              {nap.name}. License {nap.license}. {nap.street}, {nap.city},{" "}
-              {nap.state} {nap.zip}. {ctaPhone.display}.
+              {nap.name}. License {nap.license}. {ctaPhone.display}.
             </p>
           </section>
 
