@@ -107,7 +107,7 @@ export const expertQuotes: Record<string, ExpertQuoteCopy> = {
       "MonteLago, the shoreline walk, and the Del Webb clubhouse are the pins. I do not add Sun City Summerlin on the same day. Measure the lake path from the listing, not the marketing aerial.",
   },
   "/": {
-    h2: "Same-day routing starts at the Maps pin, not a call center",
+    h2: "Same-day routing with Dr. Jan, not a call center",
     quote:
       "Buyer and seller appointments start at our office. Summerlin first, Henderson second, so you are not crisscrossing I-15. Call or text (702) 500-1955.",
   },

@@ -124,10 +124,10 @@ export const faqHubCategories: FaqHubCategory[] = [
   },
   {
     id: "working",
-    h2: "How to reach Dr. Jan Duffy from this pin — working-with FAQ",
+    h2: "How to reach Dr. Jan Duffy — working-with FAQ",
     items: [
       {
-        q: "What license and brokerage should match GBP?",
+        q: "What license and brokerage is Dr. Jan with?",
         a: "Dr. Jan Duffy, license S.0197614.LLC, Berkshire Hathaway HomeServices Nevada Properties. Never Janet as the agent name.",
       },
       {

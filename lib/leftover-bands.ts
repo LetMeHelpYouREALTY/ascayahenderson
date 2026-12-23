@@ -19,20 +19,16 @@ export type LeftoverCopy = {
 export const leftoverBands: Record<string, LeftoverCopy[]> = {
   "/": [
     {
-      h2: "GBP 4.9 on this homepage — open Google Reviews from the Maps pin, then book a call",
-      body: "Reviews on this URL support Maps ranking for our office. Call (702) 500-1955. Named campuses and commute minutes beat a slogan row.",
+      h2: "Call or book a call from this homepage",
+      body: "Call (702) 500-1955. Named campuses and commute minutes beat a slogan row.",
       pins: [
         {
-          name: "4.9 on the pin",
-          note: "Star rating cited on this page. Write the review on the Google listing that matches this NAP.",
-        },
-        {
-          name: "Directions",
+          name: "Hours",
           note: "Mon–Fri 9am–6pm, Sat 10am–4pm, Sunday by appointment.",
         },
         {
           name: "Two-ZIP clock",
-          note: "Summerlin 10–15 minutes. Henderson 25–35. We do not tour twelve ZIPs from a review caption.",
+          note: "Summerlin first, Henderson second. We do not tour twelve ZIPs in one day.",
         },
         {
           name: "License on the card",
@@ -41,8 +37,8 @@ export const leftoverBands: Record<string, LeftoverCopy[]> = {
       ],
     },
     {
-      h2: "Call (702) 500-1955 from this homepage — Summerlin 10–15 or Henderson 25–35 from our office",
-      body: "The Maps pin is this desk. Live MLS is RealScout. We sequence the first loop from our office. Call (702) 500-1955.",
+      h2: "Call (702) 500-1955 from this homepage — Summerlin or Henderson first",
+      body: "Live MLS is RealScout. We sequence the first loop from our office. Call (702) 500-1955.",
       pins: [
         {
           name: "Buyer file",
@@ -266,7 +262,7 @@ export const leftoverBands: Record<string, LeftoverCopy[]> = {
         },
         {
           name: "License S.0197614.LLC",
-          note: "Dr. Jan Duffy, BHHS Nevada Properties. Showing access questions stay at this pin.",
+          note: "Dr. Jan Duffy, BHHS Nevada Properties. Showing access questions stay with Dr. Jan.",
         },
       ],
     },
@@ -320,7 +316,7 @@ export const leftoverBands: Record<string, LeftoverCopy[]> = {
       pins: [
         {
           name: "Correct domain",
-          note: "heyberkshire.com with the padlock. Maps pin is our office.",
+          note: "heyberkshire.com with the padlock.",
         },
         {
           name: "Out of scope",
@@ -436,7 +432,7 @@ export const leftoverBands: Record<string, LeftoverCopy[]> = {
       pins: [
         {
           name: "Brokerage on the contract",
-          note: "BHHS Nevada Properties is the named brokerage. Samples are reviewed at this pin before you sign.",
+          note: "BHHS Nevada Properties is the named brokerage. Samples are reviewed before you sign.",
         },
         {
           name: "Referral desk",
@@ -494,7 +490,7 @@ export const leftoverBands: Record<string, LeftoverCopy[]> = {
         },
         {
           name: "Shea / Pulte / Taylor Morrison",
-          note: "Trilogy, Inspirada, Cadence, Mountains Edge. One corridor per afternoon from this pin.",
+          note: "Trilogy, Inspirada, Cadence, Mountains Edge. One corridor per afternoon.",
         },
       ],
     },
@@ -710,7 +706,7 @@ export const leftoverBands: Record<string, LeftoverCopy[]> = {
         },
         {
           name: "Downsize",
-          note: "List the larger home or tour Sun City Summerlin the same afternoon — 10–15 minutes from this pin.",
+          note: "List the larger home or tour Sun City Summerlin the same afternoon.",
         },
         {
           name: "Divorce or probate",
@@ -871,7 +867,7 @@ export const leftoverBands: Record<string, LeftoverCopy[]> = {
           note: "Published January 2026 bands ~$525K to $750K+. Robert Trent Jones Jr. card 74.1 / 140.",
         },
         {
-          name: "Two stops from this pin",
+          name: "Two stops on tour days",
           note: "Current house and next ZIP share our office as the start.",
         },
         {
@@ -1579,8 +1575,8 @@ export const leftoverBands: Record<string, LeftoverCopy[]> = {
   ],
   "/contact": [
     {
-      h2: "Walk-in hours and (702) 500-1955 at our office — the Maps pin is this desk",
-      body: "Berkshire Hathaway HomeServices Nevada Properties. License S.0197614.LLC. Call (702) 500-1955. Closed volume cited on this site: $127M+ since 2008. Map, Directions, and Google Reviews stay on this URL.",
+      h2: "Office hours and (702) 500-1955",
+      body: "Berkshire Hathaway HomeServices Nevada Properties. License S.0197614.LLC. Call (702) 500-1955. Closed volume cited on this site: $127M+ since 2008.",
       pins: [
         {
           name: "Call or text (702) 500-1955",
@@ -1595,8 +1591,8 @@ export const leftoverBands: Record<string, LeftoverCopy[]> = {
           note: "Las Vegas, NV.",
         },
         {
-          name: "Hours on the GBP listing",
-          note: "Mon–Fri 9am–6pm, Sat 10am–4pm, Sunday by appointment. Walk-ins welcome during posted hours.",
+          name: "Hours",
+          note: "Mon–Fri 9am–6pm, Sat 10am–4pm, Sunday by appointment. Call or text to set a time to meet.",
         },
       ],
     },
@@ -1617,8 +1613,8 @@ export const leftoverBands: Record<string, LeftoverCopy[]> = {
           note: "Phone consult, showing, or our office meeting. Bring photo ID and target ZIPs.",
         },
         {
-          name: "Maps pin",
-          note: "License S.0197614.LLC.",
+          name: "Brokerage and license",
+          note: "Berkshire Hathaway HomeServices Nevada Properties · License S.0197614.LLC.",
         },
       ],
     },
@@ -1786,7 +1782,7 @@ export const leftoverBands: Record<string, LeftoverCopy[]> = {
       pins: [
         {
           name: "The Ridges",
-          note: "15–20 minutes to the guardhouse from our office. Confirm the list that morning.",
+          note: "Confirm the list that morning.",
         },
         {
           name: "8,400 sq ft",
@@ -2184,7 +2180,7 @@ export const leftoverBands: Record<string, LeftoverCopy[]> = {
       pins: [
         {
           name: "View Google Reviews",
-          note: "Same pin as the footer NAP. Do not use a different street.",
+          note: "The link is in the footer on every page.",
         },
         {
           name: "Dated files",
@@ -2333,7 +2329,7 @@ export const leftoverBands: Record<string, LeftoverCopy[]> = {
           note: "homes@heyberkshire.com for documents. Do not send listing keys by unsecured email.",
         },
         {
-          name: "Maps pin",
+          name: "Brokerage and license",
           note: "Berkshire Hathaway HomeServices Nevada Properties. License S.0197614.LLC.",
         },
       ],

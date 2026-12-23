@@ -30,7 +30,7 @@ const byPath: Record<string, PlaceDrive> = {
   "/neighborhoods/centennial-hills": {
     place: "Centennial Hills",
     driveMinutes: "15–20 minutes via US-95",
-    note: "Mountain-view streets near Floyd Lamb Park are a short hop from the office pin.",
+    note: "Mountain-view streets near Floyd Lamb Park fit the same northwest loop.",
   },
   "/neighborhoods/green-valley": {
     place: "Green Valley",
@@ -94,12 +94,12 @@ const byPath: Record<string, PlaceDrive> = {
   },
   "/": {
     place: "Las Vegas, Henderson, and Summerlin tours",
-    driveMinutes: "same day from this pin",
+    driveMinutes: "same day",
     note: "Buyer and seller appointments start at the west-valley office, then loop Summerlin first and Henderson second.",
   },
   "/about": {
     place: "an in-person consult with Dr. Jan Duffy",
-    driveMinutes: "you are already at the pin",
+    driveMinutes: "in person or by phone",
     note: "License S.0197614.LLC appointments are held at our office unless we meet at a listing.",
   },
   "/contact": {
@@ -108,8 +108,8 @@ const byPath: Record<string, PlaceDrive> = {
     note: "Walk-ins during posted hours are welcome; Calendly showings can start here and continue to the property.",
   },
   "/google-business": {
-    place: "the Google Business Profile address",
-    driveMinutes: "this is the Maps pin",
+    place: "contacting Dr. Jan Duffy",
+    driveMinutes: "by phone",
     note: "Call or text (702) 500-1955 for a same-day reply.",
   },
   "/faq": {
@@ -129,7 +129,7 @@ const byPath: Record<string, PlaceDrive> = {
   },
   "/listings": {
     place: "live MLS search follow-up",
-    driveMinutes: "same-day tours from this pin",
+    driveMinutes: "same-day tours",
     note: "Save the RealScout results, then we sequence Summerlin, Henderson, or 55+ stops from our office",
   },
   "/home-valuation": {
@@ -169,7 +169,7 @@ const byPath: Record<string, PlaceDrive> = {
   },
   "/sellers/move-up": {
     place: "sale-and-purchase timing",
-    driveMinutes: "two stops from this pin",
+    driveMinutes: "two stops",
     note: "We map your current home and your next ZIP so both tours share one west-valley start.",
   },
   "/sellers/downsizing": {
@@ -189,7 +189,7 @@ const byPath: Record<string, PlaceDrive> = {
   },
   "/relocation": {
     place: "inbound relocation planning",
-    driveMinutes: "tour week from this pin",
+    driveMinutes: "one tour week",
     note: "We build a three-day Summerlin-then-Henderson itinerary so you are not crisscrossing the valley.",
   },
   "/investment-properties": {
@@ -253,7 +253,7 @@ export default function OfficeProximity({ path }: OfficeProximityProps) {
         {row.note}
       </p>
       <p className="text-sm text-slate-600 mb-4">
-        Office (matches Google Business): {officePhone.display}. Call or text{" "}
+        Office: {officePhone.display}. Call or text{" "}
         {ctaPhone.display}. Hours: Mon–Fri 9am–6pm, Sat 10am–4pm, Sunday by
         appointment.
       </p>
