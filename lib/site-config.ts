@@ -71,28 +71,6 @@ export const marketStats = {
     monthsSupply: "Nearly 7",
     monthsSupplyYearAgo: "Five months a year ago",
   },
-  henderson: {
-    medianPrice: 485000,
-    medianPriceFormatted: "$485,000",
-    yearOverYearChange: "+5.1%",
-    daysOnMarket: 24,
-    activeListings: 1280,
-  },
-  summerlin: {
-    medianPrice: 625000,
-    medianPriceFormatted: "$625,000",
-    yearOverYearChange: "+6.8%",
-    daysOnMarket: 22,
-    luxuryMedian: 1200000,
-    luxuryMedianFormatted: "$1.2M",
-  },
-  luxury: {
-    medianPrice: 1200000,
-    medianPriceFormatted: "$1.2M",
-    activeListings: 890,
-    daysOnMarket: 45,
-    pricePerSqFt: 385,
-  },
 };
 
 // Agent Stats
@@ -120,7 +98,6 @@ export const neighborhoods = [
     slug: "summerlin",
     description:
       "Master-planned community with 150+ parks, trails, and Red Rock Canyon access",
-    medianPrice: "$625,000",
     highlights: [
       "Red Rock views",
       "150+ parks",
@@ -133,7 +110,6 @@ export const neighborhoods = [
     slug: "henderson",
     description:
       "Nevada's second-largest city with parks, trails, and master-planned villages",
-    medianPrice: "$485,000",
     highlights: [
       "Lake Las Vegas",
       "Green Valley",
@@ -145,14 +121,12 @@ export const neighborhoods = [
     name: "Green Valley",
     slug: "green-valley",
     description: "Henderson community with mature landscaping",
-    medianPrice: "$520,000",
     highlights: ["Golf courses", "Walking trails", "Shopping", "Parks"],
   },
   {
     name: "The Ridges",
     slug: "the-ridges",
     description: "Ultra-luxury guard-gated community in Summerlin",
-    medianPrice: "$2.5M",
     highlights: [
       "Celebrity homes",
       "Custom estates",
@@ -164,7 +138,6 @@ export const neighborhoods = [
     name: "Southern Highlands",
     slug: "southern-highlands",
     description: "Master-planned luxury community with championship golf",
-    medianPrice: "$750,000",
     highlights: [
       "Golf community",
       "Guard-gated",
@@ -176,7 +149,6 @@ export const neighborhoods = [
     name: "North Las Vegas",
     slug: "north-las-vegas",
     description: "Rapidly growing area with affordable new construction",
-    medianPrice: "$385,000",
     highlights: [
       "New construction",
       "Affordable",
@@ -188,7 +160,6 @@ export const neighborhoods = [
     name: "Skye Canyon",
     slug: "skye-canyon",
     description: "Newer master-planned community in northwest Las Vegas",
-    medianPrice: "$550,000",
     highlights: [
       "New homes",
       "Mountain views",
@@ -200,14 +171,12 @@ export const neighborhoods = [
     name: "Centennial Hills",
     slug: "centennial-hills",
     description: "Northwest Las Vegas community with mountain proximity",
-    medianPrice: "$495,000",
     highlights: ["Mountain access", "Parks", "Shopping", "Recreation centers"],
   },
   {
     name: "Inspirada",
     slug: "inspirada",
     description: "Henderson master-planned community with resort-style living",
-    medianPrice: "$525,000",
     highlights: [
       "Resort pools",
       "Walking trails",
@@ -219,7 +188,6 @@ export const neighborhoods = [
     name: "Mountains Edge",
     slug: "mountains-edge",
     description: "Southwest Las Vegas master-planned community",
-    medianPrice: "$475,000",
     highlights: [
       "Mountain views",
       "Parks",
