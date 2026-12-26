@@ -14,7 +14,7 @@ import { headers } from "next/headers";
 import { pageMetadata } from "@/lib/seo";
 import { getPageDomainConfig } from "@/lib/get-domain-config";
 import { ctaPhone, nap } from "@/lib/contact";
-import { marketStats as stats } from "@/lib/site-config";
+import { localMarket, marketStats as stats } from "@/lib/site-config";
 import { photoForHeading } from "@/lib/heading-photos";
 import { mediaUrl, photos } from "@/lib/media";
 import OpenHousesMap from "@/components/sections/OpenHousesMap";
@@ -183,9 +183,8 @@ export default async function Home() {
                 }
               />
               <p className="text-lg text-slate-600 mb-8 text-center">
-                Same west-valley start at our office. We
-                pick two contrasting pins so you are not averaging the whole
-                valley.
+                Same west-valley start at our office. We pick two contrasting
+                pins so you are not averaging the whole valley.
               </p>
               <div className="grid md:grid-cols-3 gap-6">
                 <div className="rounded-xl border border-slate-200 p-6">
@@ -231,7 +230,8 @@ export default async function Home() {
         <div className="container mx-auto px-4">
           <div className="text-center mb-10">
             <h2 className="text-3xl font-bold mb-3">
-              January 2026 valley snapshot — then we apply it to your ZIP
+              Las Vegas valley market, November 2026 — then we apply it to your
+              ZIP
             </h2>
             <HeadingPhoto
               path="/"
@@ -239,34 +239,36 @@ export default async function Home() {
               photo={photos.sellers}
               className="max-w-4xl mx-auto"
               heading={
-                "January 2026 valley snapshot \u2014 then we apply it to your ZIP"
+                "Las Vegas valley market, November 2026 \u2014 then we apply it to your ZIP"
               }
             />
             <p className="text-slate-400">
-              Current data — updated {stats.lastUpdated}
+              Las Vegas valley, {stats.lasVegas.period} · Source:{" "}
+              {stats.lasVegas.source}
             </p>
           </div>
           <div className="grid grid-cols-2 md:grid-cols-4 gap-8 max-w-4xl mx-auto">
             {[
               {
                 value: stats.lasVegas.medianPriceFormatted,
-                label: "Median Price",
-                sub: stats.lasVegas.yearOverYearChange + " YoY",
+                label: "Median Single-Family Price",
+                sub: stats.lasVegas.priceChange,
               },
               {
-                value: String(stats.lasVegas.daysOnMarket),
-                label: "Avg Days on Market",
+                value: stats.lasVegas.soldWithin60DaysPct + "%",
+                label: "Homes Sold Within 60 Days",
                 sub: "",
               },
               {
-                value: stats.lasVegas.activeListings.toLocaleString("en-US"),
-                label: "Active Listings",
-                sub: "",
+                value:
+                  stats.lasVegas.singleFamilyForSale.toLocaleString("en-US"),
+                label: "Single-Family Homes for Sale",
+                sub: stats.lasVegas.singleFamilyForSaleChange,
               },
               {
-                value: String(stats.lasVegas.inventoryMonths),
-                label: "Months Inventory",
-                sub: "",
+                value: stats.lasVegas.monthsSupply,
+                label: "Months of Supply",
+                sub: stats.lasVegas.monthsSupplyYearAgo,
               },
             ].map(({ value, label, sub }) => (
               <div key={label} className="text-center">
@@ -282,6 +284,12 @@ export default async function Home() {
               </div>
             ))}
           </div>
+          <p className="text-center text-slate-300 text-sm max-w-3xl mx-auto mt-8">
+            Closer to home: {localMarket.area} had {localMarket.activeListings}{" "}
+            homes listed for sale in {localMarket.period} and{" "}
+            {localMarket.salesLast12Months} sales over the 12 months ending
+            then. Source: {localMarket.source}, {localMarket.period}.
+          </p>
           <div className="text-center mt-8">
             <Link
               href="/market-report"

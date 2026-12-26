@@ -222,9 +222,9 @@ export const expertQuotes: Record<string, ExpertQuoteCopy> = {
       "I show marketing samples and referral paths at our office. The brand is Berkshire Hathaway HomeServices Nevada Properties. Call (702) 500-1955. License S.0197614.LLC.",
   },
   "/market-insights": {
-    h2: "Apply January 2026 numbers to your ZIP, then we drive",
+    h2: "Apply November 2026 valley numbers to your ZIP, then we drive",
     quote:
-      "Median and days-on-market snapshots live on this page. The decision needs your address. Call (702) 500-1955. We apply the numbers at our office, then drive.",
+      "Valley median and sales-pace figures live on this page. The decision needs your address. Call (702) 500-1955. We apply the numbers at our office, then drive.",
   },
   "/market-update": {
     h2: "A metro headline is not a CMA for your address",

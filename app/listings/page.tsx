@@ -193,7 +193,8 @@ export default function ListingsPage() {
             <p className="text-slate-600 text-center max-w-3xl mx-auto mb-8">
               Nevada has no state income tax. Confirm the week you tour: under
               $400K condos and townhomes, $400K–$600K at 1,800–2,400 sq ft
-              typical, $1M+ guard-gated product. Call (702) 500-1955 from our office.
+              typical, $1M+ guard-gated product. Call (702) 500-1955 from our
+              office.
             </p>
             <div className="space-y-4">
               {priceRanges.map((price, index) => (
@@ -228,9 +229,9 @@ export default function ListingsPage() {
               Live MLS from our office, then the first two ZIP loops
             </h2>
             <p className="text-slate-300 text-center max-w-3xl mx-auto mb-8">
-              Search is opened at our office. Dr. Jan Duffy sequences
-              Summerlin 10–15 minutes west, then a Henderson loop if that is the
-              brief. Call (702) 500-1955.
+              Search is opened at our office. Dr. Jan Duffy sequences Summerlin
+              10–15 minutes west, then a Henderson loop if that is the brief.
+              Call (702) 500-1955.
             </p>
             <div className="grid md:grid-cols-2 lg:grid-cols-4 gap-6">
               <div className="text-center">
@@ -290,27 +291,40 @@ export default function ListingsPage() {
             <div className="grid grid-cols-2 md:grid-cols-4 gap-4">
               <div className="bg-blue-50 rounded-lg p-6 text-center">
                 <div className="text-3xl font-bold text-blue-600 mb-1">
-                  $450K
+                  $476K
                 </div>
-                <div className="text-sm text-slate-600">Median Home Price</div>
-              </div>
-              <div className="bg-blue-50 rounded-lg p-6 text-center">
-                <div className="text-3xl font-bold text-blue-600 mb-1">28</div>
-                <div className="text-sm text-slate-600">Avg Days on Market</div>
-              </div>
-              <div className="bg-blue-50 rounded-lg p-6 text-center">
-                <div className="text-3xl font-bold text-blue-600 mb-1">
-                  4,850
+                <div className="text-sm text-slate-600">
+                  Median Single-Family Price
                 </div>
-                <div className="text-sm text-slate-600">Active Listings</div>
               </div>
               <div className="bg-blue-50 rounded-lg p-6 text-center">
                 <div className="text-3xl font-bold text-blue-600 mb-1">
-                  +4.2%
+                  69.2%
                 </div>
-                <div className="text-sm text-slate-600">Year-Over-Year</div>
+                <div className="text-sm text-slate-600">
+                  Sold Within 60 Days
+                </div>
+              </div>
+              <div className="bg-blue-50 rounded-lg p-6 text-center">
+                <div className="text-3xl font-bold text-blue-600 mb-1">
+                  7,753
+                </div>
+                <div className="text-sm text-slate-600">
+                  Single-Family Homes for Sale
+                </div>
+              </div>
+              <div className="bg-blue-50 rounded-lg p-6 text-center">
+                <div className="text-3xl font-bold text-blue-600 mb-1">
+                  -2.7%
+                </div>
+                <div className="text-sm text-slate-600">
+                  Median Price From a Year Ago
+                </div>
               </div>
             </div>
+            <p className="text-center text-sm text-slate-500 mt-3">
+              Las Vegas valley, November 2026 · Source: Las Vegas REALTORS®
+            </p>
           </section>
 
           <ProcessSteps path="/listings" />
